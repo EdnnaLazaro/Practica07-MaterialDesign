@@ -1,0 +1,11 @@
+# Archivos locales y generados por Android Studio y Gradle
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+*.apk
+*.aab
+*.jks
+*.keystore
+.DS_Store
